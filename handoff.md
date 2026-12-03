@@ -16,6 +16,21 @@
 | LML-04 | 与 hub 产品卡封面一致 | open | p3 | self | 引用构建产出的 preview.png | `handoff.md` 下一步 4 | 2026-11-15 |
 <!-- /tier:todos -->
 
+## 当前状态
+
+Tier 0 Loom landing；CTA 收尾已落地，当前 4 项 open。
+
+
+## 文档地图
+
+- 文档入口：`docs/README.md`。
+- 待办入口：本文件 `## 待办登记（标准）`。
+
+## 归档惯例
+
+- 最近 5 条变更保留在本文件；更早记录滚入 `docs/handoff-archive-YYYY-MM-DD.md`。
+- 归档文件冻结只读，不再追加新决策。
+
 ## 项目概况
 Loom 落地页：私域内容生产白名单平台（SaaS 后台）——13 段内容生产链（CHAIN_13），AI 只产候选、
 人工 Gate 裁决、`final_id` 唯一出口、反馈回流反哺知识。Astro 7 静态站点（`output: 'static'`），
