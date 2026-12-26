@@ -66,7 +66,7 @@ Hero 的 "Join the private beta" 为主 CTA，`Request access` 为站内表单�
 
 - **技术栈与目录结构**：与 agent-world-landing 对齐（Astro 7 + React 19 island + 双语 i18n + shot.mjs 截图 + @bay/landing-ui）。
 - **页面**：首页（Hero + 13 段链 Chain + final_id Guard 演示 + CTA）/ 双语、404、隐私与条款（双语）。
-- **惯例文档**：README / handoff / AGENTS / CLAUDE / git-commit-message / docs/DEPLOYMENT。
+- **惯例文档**：README / handoff / AGENTS / CLAUDE / docs/DEPLOYMENT。
 - **文案**：首版基于产品仓库 README（13 段链、final_id 六层快照、白名单相撞产物），**未做逐项数字对账**，见下方对账清单。
 
 ## 数字型文案对账清单（产品迭代后优先核对，易过期）
